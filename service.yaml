@@ -1,0 +1,4 @@
+service:
+  name: recommendations-webinar-surface
+  owner: group:default/kubecon-squad
+  environment: development

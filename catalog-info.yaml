@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: recommendations-webinar-surface
+  title: recommendations-webinar-surface
+  description: Companion service that brings AI Recommendation Engine recommendations to the new product surface.
+  annotations:
+    github.com/project-slug: spotify-portal-public-demo/recommendations-webinar-surface
+    backstage.io/source-location: url:https://github.com/spotify-portal-public-demo/recommendations-webinar-surface
+  tags:
+    - kubecon
+    - scaffolder-demo
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/kubecon-squad
